@@ -1,0 +1,10 @@
+# Reinforcement Learning
+
+This project is based on pygame aliens example.
+[http://pygame.org/](http://pygame.org/)
+[Pygame examples](http://cs.roanoke.edu/Fall2013/CPSC120A/pygame-1.9.1-docs-html/ref/examples.html)
+
+About Q-learning knownledge & Algorithm
+[https://en.wikipedia.org/wiki/Q-learning](https://en.wikipedia.org/wiki/Q-learning)
+
+![Screenshot](https://drive.google.com/open?id=0B_qxZUKAGMQ7c0dEVW5xT2g2dVU)
