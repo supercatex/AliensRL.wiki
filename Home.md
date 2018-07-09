@@ -9,4 +9,4 @@ About Q-learning knownledge & Algorithm
 
 [screenshot](https://drive.google.com/file/d/0B_qxZUKAGMQ7c0dEVW5xT2g2dVU/view)
 
-[chart](https://drive.google.com/drive/u/0/folders/0B_qxZUKAGMQ7RjZYOThoS1RjNjg)
+[chart](https://drive.google.com/file/d/1riugPh1N8KRY7Kr0xsRnXS6oUBlprcGv/view)
