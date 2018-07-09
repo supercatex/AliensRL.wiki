@@ -8,3 +8,5 @@ About Q-learning knownledge & Algorithm
 [https://en.wikipedia.org/wiki/Q-learning](https://en.wikipedia.org/wiki/Q-learning)
 
 [screenshot](https://drive.google.com/file/d/0B_qxZUKAGMQ7c0dEVW5xT2g2dVU/view)
+
+[[https://drive.google.com/drive/u/0/folders/0B_qxZUKAGMQ7RjZYOThoS1RjNjg|alt=score]]
