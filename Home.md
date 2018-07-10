@@ -9,4 +9,6 @@ About Q-learning knownledge & Algorithm
 
 ![screenshot](https://github.com/supercatex/AliensRL/blob/master/data/aliens_screenshot.PNG)
 
-[chart](https://drive.google.com/file/d/1riugPh1N8KRY7Kr0xsRnXS6oUBlprcGv/view)
+![chart1](https://github.com/supercatex/AliensRL/blob/master/data/chart1.PNG)
+![chart2](https://github.com/supercatex/AliensRL/blob/master/data/chart2.PNG)
+![chart3](https://github.com/supercatex/AliensRL/blob/master/data/chart3.PNG)
