@@ -7,6 +7,6 @@ This project is based on pygame aliens example.
 About Q-learning knownledge & Algorithm
 [https://en.wikipedia.org/wiki/Q-learning](https://en.wikipedia.org/wiki/Q-learning)
 
-[screenshot](https://github.com/supercatex/AliensRL/blob/master/data/aliens_screenshot.PNG)
+![screenshot](https://github.com/supercatex/AliensRL/blob/master/data/aliens_screenshot.PNG)
 
 [chart](https://drive.google.com/file/d/1riugPh1N8KRY7Kr0xsRnXS6oUBlprcGv/view)
